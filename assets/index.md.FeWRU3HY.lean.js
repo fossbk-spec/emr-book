@@ -1,0 +1,1 @@
+import{_ as a,o as h,c as t,a2 as e}from"./chunks/framework.DZVjtDcb.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),s={name:"index.md"};function c(i,n,p,r,g,d){return h(),t("div",null,[...n[0]||(n[0]=[e("",2)])])}const l=a(s,[["render",c]]);export{_ as __pageData,l as default};

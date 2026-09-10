@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="emrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="40" fill="url(#emrGrad)" />
+  <circle cx="100" cy="100" r="75" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6,6" opacity="0.4"/>
+  <!-- Caduceus / Health Cross Background -->
+  <rect x="88" y="45" width="24" height="110" rx="6" fill="#ffffff" opacity="0.15" />
+  <rect x="45" y="88" width="110" height="24" rx="6" fill="#ffffff" opacity="0.15" />
+  <!-- ECG Heartbeat line -->
+  <path d="M 30 105 L 65 105 L 75 80 L 88 135 L 102 60 L 115 125 L 125 95 L 135 105 L 170 105" 
+        fill="none" stroke="url(#pulseGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Medical Cross Badge -->
+  <circle cx="100" cy="40" r="12" fill="#38bdf8" />
+  <path d="M 100 34 L 100 46 M 94 40 L 106 40" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+</svg>
